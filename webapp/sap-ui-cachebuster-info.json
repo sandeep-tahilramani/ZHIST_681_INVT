@@ -1,0 +1,22 @@
+{
+  "resources.json": 1768231603752,
+  "i18n/ListReport/ZC_PTP_681_INV_VES_SUM/i18n.properties": 1768224290000,
+  "ext/controller/ListReportExt.controller.js": 1768224290000,
+  "manifest.json": 1768231599489,
+  "test/fakeLRep.json": 1768224290000,
+  "localService/mockserver.js": 1768224290000,
+  "Component.js": 1768224288000,
+  "manifest-bundle.zip": 1768231599539,
+  "Component-preload.js": 1768231599882,
+  "ext/controller/ListReportExt-dbg.controller.js": 1768224290000,
+  "localService/mockserver-dbg.js": 1768224290000,
+  "Component-dbg.js": 1768224288000,
+  "neo-app.json": 1768231600044,
+  "di.code-validation.core_issues.json": 1768231603685,
+  "i18n/i18n.properties": 1768224290000,
+  "test/flpSandboxMockServer.html": 1768224290000,
+  "test/flpSandbox.html": 1768224290000,
+  "localService/metadata.xml": 1768224290000,
+  "localService/ZPTP_681_INV_VES_SUM_ANNO_MDL.xml": 1768224290000,
+  "annotations/annotations.xml": 1768224290000
+}
